@@ -1,0 +1,1675 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoftSprint - Digital Solutions & Growth</title>
+    <meta name="description" content="SoftSprint provides cutting-edge digital solutions, web development, and growth strategies for modern businesses.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>SoftSprint</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#services" class="nav-link">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#portfolio" class="nav-link">Portfolio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#pricing" class="nav-link">Pricing</a>
+                </li>
+                <li class="nav-item">
+                    <button class="btn btn-nav" id="getStartedBtn" onclick="openProjectModal()">Get Started</button>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="background-video">
+                <video id="hero-video" autoplay loop muted playsinline data-object-fit="cover" 
+                       poster="https://cdn.prod.website-files.com/687509712d908be6b60fe7b6%2F687765ecc168d6d7deb9f00c_vecteezy_team-of-creative-web-graphic-designer-planning-drawing_33858236-poster-00001.jpg">
+                    <source src="https://cdn.prod.website-files.com/687509712d908be6b60fe7b6%2F687765ecc168d6d7deb9f00c_vecteezy_team-of-creative-web-graphic-designer-planning-drawing_33858236-transcode.mp4" type="video/mp4">
+                    <source src="https://cdn.prod.website-files.com/687509712d908be6b60fe7b6%2F687765ecc168d6d7deb9f00c_vecteezy_team-of-creative-web-graphic-designer-planning-drawing_33858236-transcode.webm" type="video/webm">
+                </video>
+            </div>
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-badges">
+                <div class="badge">
+                    <i class="fas fa-star"></i>
+                    <span>50+ Happy Clients</span>
+                </div>
+                <div class="badge">
+                    <i class="fas fa-award"></i>
+                    <span>Premium Quality</span>
+                </div>
+                <div class="badge">
+                    <i class="fas fa-clock"></i>
+                    <span>24/7 Support</span>
+                </div>
+            </div>
+            
+            <h1 class="hero-title">
+                Professional <span class="highlight">Digital Solutions</span>
+                <br>for Modern Businesses
+            </h1>
+            
+            <p class="hero-description">
+                We create stunning websites, mobile apps, and digital experiences that drive growth. 
+                From concept to launch, we deliver exceptional results with cutting-edge technology.
+            </p>
+            
+            <div class="hero-cta">
+                <a href="#contact" class="btn btn-primary">
+                    Start Your Project
+                </a>
+                <a href="#portfolio" class="btn btn-secondary">
+                    View Our Work
+                </a>
+            </div>
+            
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Projects Delivered</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">4.9★</div>
+                    <div class="stat-label">Client Rating</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Satisfaction</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About SoftSprint</h2>
+                <p>We're passionate about creating digital solutions that make a difference</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Your Digital Growth Partner</h3>
+                    <p>
+                        At SoftSprint, we specialize in delivering cutting-edge digital solutions that 
+                        help businesses thrive in the modern digital landscape. Our team of experts 
+                        combines technical expertise with creative vision to build websites, applications, 
+                        and digital strategies that drive real results.
+                    </p>
+                    <div class="stats">
+                        <div class="stat">
+                            <h4>50+</h4>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="stat">
+                            <h4>25+</h4>
+                            <p>Happy Clients</p>
+                        </div>
+                        <div class="stat">
+                            <h4>3+</h4>
+                            <p>Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-code"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- iOS App Showcase Section -->
+    <section id="showcase" class="showcase">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our iOS App Development Process</h2>
+                <p>From concept to App Store - we deliver premium iOS applications</p>
+            </div>
+            
+            <div class="showcase-content">
+                <div class="showcase-video">
+                    <div class="video-container">
+                        <video class="showcase-video-player" controls poster="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80">
+                            <source src="https://player.vimeo.com/external/371433846.sd.mp4?s=236da2f3c0fd273d2c6d9a064f3ae35579b2bbdf&profile_id=165&oauth2_token_id=57447761" type="video/mp4">
+                        </video>
+                        <div class="video-overlay">
+                            <button class="play-button">
+                                <i class="fas fa-play"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="showcase-features">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fab fa-apple"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h3>Native iOS Development</h3>
+                            <p>Built with Swift and SwiftUI for optimal performance and native iOS experience.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h3>Responsive Design</h3>
+                            <p>Perfectly optimized for all iPhone and iPad screen sizes and orientations.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h3>App Store Ready</h3>
+                            <p>Follows Apple's guidelines and best practices for seamless App Store approval.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>What We Do Best</h2>
+                <p>Empowering businesses with innovative digital solutions that drive growth and success</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-block">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Custom Web Development</h3>
+                    <p>Bespoke websites & applications built with latest technologies</p>
+                </div>
+                
+                <div class="service-block">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile App Solutions</h3>
+                    <p>Native & cross-platform apps for iOS & Android</p>
+                </div>
+                
+                <div class="service-block">
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Creative Design Services</h3>
+                    <p>Stunning UI/UX designs that captivate & convert</p>
+                </div>
+                
+                <div class="service-block">
+                    <div class="service-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3>Cloud Infrastructure</h3>
+                    <p>Scalable & secure cloud solutions for any business</p>
+                </div>
+                
+                <div class="service-block">
+                    <div class="service-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI & Machine Learning</h3>
+                    <p>Intelligent automation & data-driven insights</p>
+                </div>
+                
+                <div class="service-block">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Digital Marketing</h3>
+                    <p>Strategic campaigns that boost visibility & revenue</p>
+                </div>
+                
+                <div class="service-block">
+                    <div class="service-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Business Intelligence</h3>
+                    <p>Data analytics & reporting for informed decisions</p>
+                </div>
+                
+                <div class="service-block">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Cybersecurity</h3>
+                    <p>Complete protection & compliance solutions</p>
+                </div>
+            </div>
+            
+            <div class="services-cta">
+                <a href="#contact" class="btn btn-primary">Get Started Today</a>
+                <a href="#portfolio" class="btn btn-outline">View Our Work</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industry Landing Pages Section -->
+    <section id="industry-pages" class="industry-pages">
+        <div class="container">
+            <div class="section-header">
+                <div class="free-badge">
+                    <i class="fas fa-star"></i>
+                    <span>1 Month Free – No Credit Card</span>
+                </div>
+                <h2>Free Industry Landing Pages</h2>
+                <p>Professional landing pages designed specifically for your industry. Get online in 48 hours with your free month trial. Zero upfront cost, zero commitment.</p>
+            </div>
+            
+            <div class="carousel-container">
+                <button class="carousel-btn prev-btn" id="prevBtn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                
+                <div class="carousel-wrapper">
+                    <div class="carousel-track" id="carouselTrack">
+                        <div class="industry-slide">
+                            <div class="slide-badge">FREE TRIAL</div>
+                            <div class="slide-image">
+                                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Restaurant" />
+                            </div>
+                            <div class="slide-content">
+                                <h3>Restaurant Landing Pages</h3>
+                                <p>Attract more customers with professional restaurant websites designed for local dining</p>
+                                <div class="slide-features">
+                                    <div class="feature-row">
+                                        <i class="fas fa-mobile-alt"></i>
+                                        <span>Mobile Optimized</span>
+                                        <i class="fas fa-search"></i>
+                                        <span>SEO Ready</span>
+                                    </div>
+                                    <div class="feature-row">
+                                        <i class="fas fa-tachometer-alt"></i>
+                                        <span>Fast Loading</span>
+                                        <i class="fas fa-book-open"></i>
+                                        <span>Menu Showcase</span>
+                                    </div>
+                                </div>
+                                <div class="slide-footer">Perfect for cafes & restaurants</div>
+                                <button class="trial-btn restaurant-btn">Start 1 Month FREE Trial</button>
+                            </div>
+                        </div>
+                        
+                        <div class="industry-slide">
+                            <div class="slide-badge">FREE TRIAL</div>
+                            <div class="slide-image">
+                                <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2074&q=80" alt="Hair Salon" />
+                            </div>
+                            <div class="slide-content">
+                                <h3>Hair Salon Landing Page</h3>
+                                <p>Stylish salon websites designed for beauty professionals and appointment bookings</p>
+                                <div class="slide-features">
+                                    <div class="feature-row">
+                                        <i class="fas fa-palette"></i>
+                                        <span>Stylish Design</span>
+                                        <i class="fas fa-calendar-alt"></i>
+                                        <span>Booking Focus</span>
+                                    </div>
+                                    <div class="feature-row">
+                                        <i class="fas fa-images"></i>
+                                        <span>Portfolio Ready</span>
+                                        <i class="fas fa-mobile-alt"></i>
+                                        <span>Mobile Friendly</span>
+                                    </div>
+                                </div>
+                                <div class="slide-footer">Perfect for salons & stylists</div>
+                                <button class="trial-btn salon-btn">Start 1 Month FREE Trial</button>
+                            </div>
+                        </div>
+                        
+                        <div class="industry-slide">
+                            <div class="slide-badge">FREE TRIAL</div>
+                            <div class="slide-image">
+                                <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Plumbing" />
+                            </div>
+                            <div class="slide-content">
+                                <h3>Plumbing Landing Page</h3>
+                                <p>Professional plumbing websites designed for emergency services and local contractors</p>
+                                <div class="slide-features">
+                                    <div class="feature-row">
+                                        <i class="fas fa-exclamation-triangle"></i>
+                                        <span>Emergency Ready</span>
+                                        <i class="fas fa-map-marker-alt"></i>
+                                        <span>Local SEO</span>
+                                    </div>
+                                    <div class="feature-row">
+                                        <i class="fas fa-clock"></i>
+                                        <span>Fast Response</span>
+                                        <i class="fas fa-shield-alt"></i>
+                                        <span>Trust Building</span>
+                                    </div>
+                                </div>
+                                <div class="slide-footer">Perfect for plumbers & contractors</div>
+                                <button class="trial-btn plumbing-btn">Start 1 Month FREE Trial</button>
+                            </div>
+                        </div>
+                        
+                        <div class="industry-slide">
+                            <div class="slide-badge">FREE TRIAL</div>
+                            <div class="slide-image">
+                                <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Fitness" />
+                            </div>
+                            <div class="slide-content">
+                                <h3>Fitness Landing Page</h3>
+                                <p>Energetic gym websites designed for fitness centers and membership growth</p>
+                                <div class="slide-features">
+                                    <div class="feature-row">
+                                        <i class="fas fa-calendar-check"></i>
+                                        <span>Class Schedules</span>
+                                        <i class="fas fa-users"></i>
+                                        <span>Membership Focus</span>
+                                    </div>
+                                    <div class="feature-row">
+                                        <i class="fas fa-fire"></i>
+                                        <span>Motivational</span>
+                                        <i class="fas fa-chart-line"></i>
+                                        <span>Results</span>
+                                    </div>
+                                </div>
+                                <div class="slide-footer">Perfect for gyms & trainers</div>
+                                <button class="trial-btn fitness-btn">Start 1 Month FREE Trial</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="carousel-btn next-btn" id="nextBtn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            
+            <div class="carousel-dots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+                <span class="dot" data-slide="3"></span>
+            </div>
+            
+            <div class="section-bottom-cta">
+                <a href="#contact" class="cta-btn primary-cta">
+                    <i class="fas fa-code"></i>
+                    Build Website
+                </a>
+                <a href="#portfolio" class="cta-btn secondary-cta">
+                    <i class="fas fa-eye"></i>
+                    View Work
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Critical Business Problem Section -->
+    <section id="critical-problems" class="critical-problems">
+        <div class="container">
+            <div class="section-header">
+                <div class="problem-badge">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    Critical Business Problem
+                </div>
+                <h2>Tech Bottlenecks Are <span class="highlight">Costing You Growth</span></h2>
+                <p>While systems, data, and workflows stay fragmented, competitors ship faster.<br>Here's what we fix first:</p>
+            </div>
+            
+            <div class="problems-grid">
+                <div class="problem-card manual">
+                    <div class="problem-icon">
+                        <i class="fas fa-user-clock"></i>
+                    </div>
+                    <div class="problem-content">
+                        <h3>Manual, Repetitive Work</h3>
+                        <p>Teams waste hours on tasks that AI could automate.</p>
+                        <div class="problem-stat">
+                            <div class="stat-number">30-50% time</div>
+                            <div class="stat-description">spent on manual processes</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="problem-card delivery">
+                    <div class="problem-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="problem-content">
+                        <h3>Slow Delivery & Tech Debt</h3>
+                        <p>Features take too long to ship, and bugs keep coming back.</p>
+                        <div class="problem-stat">
+                            <div class="stat-number">2x faster teams</div>
+                            <div class="stat-description">use CI/CD and modern tooling</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="problem-card scaling">
+                    <div class="problem-icon">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <div class="problem-content">
+                        <h3>Scaling & Reliability Issues</h3>
+                        <p>Systems break under load—downtime hurts revenue.</p>
+                        <div class="problem-stat">
+                            <div class="stat-number">9/10 outages</div>
+                            <div class="stat-description">are preventable with best practices</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="problem-card data">
+                    <div class="problem-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <div class="problem-content">
+                        <h3>Data Stuck in Silos</h3>
+                        <p>No single source of truth; decisions are slow.</p>
+                        <div class="problem-stat">
+                            <div class="stat-number">70% of data</div>
+                            <div class="stat-description">never used for decisions</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="problems-cta">
+                <button class="btn-revenue-calculator" id="revenueCalculatorBtn">
+                    <i class="fas fa-calculator"></i>
+                    Calculate Your Revenue
+                </button>
+                <a href="#portfolio" class="btn-view-work">
+                    <i class="fas fa-eye"></i>
+                    View Work
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <div class="pricing-badge">
+                    <i class="fas fa-star"></i>
+                    New Pricing Plans
+                </div>
+                <h2>Choose Your Website Package</h2>
+                <p>Professional websites built to match your business stage — from simple setups to full-scale platforms.<br>All packages are one-time build fees. Hosting & support available for £19/month.</p>
+            </div>
+            
+            <div class="pricing-grid">
+                <!-- Essential Package -->
+                <div class="pricing-card essential">
+                    <div class="pricing-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Essential</h3>
+                    <div class="pricing-details">
+                        <div class="price-row">
+                            <span class="price-from">From</span>
+                            <span class="price">£199</span>
+                            <span class="price-type">One-time</span>
+                        </div>
+                        <div class="save-badge">Save 25%</div>
+                    </div>
+                    <p class="package-description">Perfect for local businesses needing a clean, professional online presence.</p>
+                    
+                    <div class="package-specs">
+                        <div class="spec-item">
+                            <i class="far fa-file-alt"></i>
+                            <span>1-5 pages</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class="fas fa-clock"></i>
+                            <span>3-5 working days</span>
+                        </div>
+                    </div>
+                    
+                    <div class="features-section">
+                        <h4>Website Features</h4>
+                        <ul class="features-list">
+                            <li><i class="fas fa-check"></i> 1-5 custom pages</li>
+                            <li><i class="fas fa-check"></i> Mobile-responsive design</li>
+                            <li><i class="fas fa-check"></i> Basic contact form</li>
+                            <li><i class="fas fa-check"></i> Basic SEO setup</li>
+                            <li><i class="fas fa-check"></i> SSL security certificate</li>
+                            <li><i class="fas fa-check"></i> Google Business integration</li>
+                            <li><i class="fas fa-check"></i> 14-day launch support</li>
+                        </ul>
+                        
+                        <h4>Hosting & Support:</h4>
+                        <ul class="hosting-list">
+                            <li><i class="fas fa-check"></i> £19/month (optional)</li>
+                        </ul>
+                    </div>
+                    
+                    <button class="pricing-btn essential-btn" id="essentialBtn">
+                        <i class="fas fa-rocket"></i>
+                        Build Website
+                    </button>
+                </div>
+                
+                <!-- Professional Package -->
+                <div class="pricing-card professional popular">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="pricing-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Professional</h3>
+                    <div class="pricing-details">
+                        <div class="price-row">
+                            <span class="price-from">From</span>
+                            <span class="price">£800</span>
+                            <span class="price-type">One-time</span>
+                        </div>
+                        <div class="save-badge">Save 25%</div>
+                    </div>
+                    <p class="package-description">For growing businesses needing bookings, lead funnels, or custom tools.</p>
+                    
+                    <div class="package-specs">
+                        <div class="spec-item">
+                            <i class="far fa-file-alt"></i>
+                            <span>6-10 pages</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class="fas fa-clock"></i>
+                            <span>5-7 working days</span>
+                        </div>
+                    </div>
+                    
+                    <div class="features-section">
+                        <h4>Website Features</h4>
+                        <ul class="features-list">
+                            <li><i class="fas fa-check"></i> 6-10 custom pages</li>
+                            <li><i class="fas fa-check"></i> Online booking or advanced forms</li>
+                            <li><i class="fas fa-check"></i> SEO-optimised content</li>
+                            <li><i class="fas fa-check"></i> Mobile-first design</li>
+                            <li><i class="fas fa-check"></i> Blog or resources section</li>
+                            <li><i class="fas fa-check"></i> Optional e-commerce</li>
+                            <li><i class="fas fa-check"></i> 30-day launch support</li>
+                        </ul>
+                        
+                        <h4>Hosting & Support:</h4>
+                        <ul class="hosting-list">
+                            <li><i class="fas fa-check"></i> £19/month (optional)</li>
+                        </ul>
+                    </div>
+                    
+                    <button class="pricing-btn professional-btn" id="professionalBtn">
+                        <i class="fas fa-rocket"></i>
+                        Build Website
+                    </button>
+                    <button class="pricing-btn-secondary" id="viewWorkBtn">
+                        <i class="fas fa-eye"></i>
+                        View Work
+                    </button>
+                </div>
+                
+                <!-- Business Package -->
+                <div class="pricing-card business">
+                    <div class="pricing-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <h3>Business</h3>
+                    <div class="pricing-details">
+                        <div class="price-row">
+                            <span class="price-from">From</span>
+                            <span class="price">£3500</span>
+                            <span class="price-type">Scoped and Quoted</span>
+                        </div>
+                        <div class="save-badge business-save">Save 40%</div>
+                    </div>
+                    <p class="package-description">For complex platforms with dashboards, integrations, and long-term support.</p>
+                    
+                    <div class="package-specs">
+                        <div class="spec-item">
+                            <i class="far fa-file-alt"></i>
+                            <span>8-12 pages</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Based on scope</span>
+                        </div>
+                    </div>
+                    
+                    <div class="features-section">
+                        <h4>Website Features</h4>
+                        <ul class="features-list">
+                            <li><i class="fas fa-check"></i> Full-scale development</li>
+                            <li><i class="fas fa-check"></i> Feature planning + tech architecture</li>
+                            <li><i class="fas fa-check"></i> Secure infrastructure</li>
+                            <li><i class="fas fa-check"></i> Long-term support options</li>
+                        </ul>
+                        
+                        <h4>Hosting & Support:</h4>
+                        <ul class="hosting-list">
+                            <li><i class="fas fa-check"></i> Based on build requirements</li>
+                        </ul>
+                    </div>
+                    
+                    <button class="pricing-btn business-btn" id="businessBtn">
+                        Book a Discovery Call
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Real Success Stories Section -->
+    <section id="success-stories" class="success-stories">
+        <div class="container">
+            <div class="section-header">
+                <div class="success-badge">
+                    <i class="fas fa-star"></i>
+                    Real Success Stories
+                </div>
+                <h2>Real Success Stories From <span class="highlight">Real Clients</span></h2>
+                <p>See what real business owners say about working with SoftSprint — and the results they achieved.</p>
+            </div>
+            
+            <div class="success-metrics">
+                <div class="metric-card">
+                    <div class="metric-number">50+</div>
+                    <div class="metric-label">Websites Delivered</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-number">4.9</div>
+                    <div class="metric-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="metric-label">Average Rating</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-number">48hrs</div>
+                    <div class="metric-label">Average Delivery</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-number">100%</div>
+                    <div class="metric-label">Client Satisfaction</div>
+                </div>
+            </div>
+            
+            <div class="testimonials-container">
+                <div class="testimonials-track" id="testimonialsTrack">
+                    <div class="testimonial-card">
+                        <div class="testimonial-header">
+                            <div class="client-photo">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=150&q=80" alt="Suleman Sacranie" />
+                            </div>
+                            <div class="client-info">
+                                <h4>Suleman Sacranie</h4>
+                                <p>Co-founder, EchoNest, AI Mental Health Platform</p>
+                            </div>
+                        </div>
+                        <div class="testimonial-content">
+                            <p>"Amazing work! We've served 2,000+ users in the first 6 months with 85% reporting improved mental wellness."</p>
+                        </div>
+                        <div class="testimonial-result">
+                            <i class="fas fa-check"></i>
+                            <span>2,000+ users in 6 months</span>
+                        </div>
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-header">
+                            <div class="client-photo">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=150&q=80" alt="Suleman Sacranie" />
+                            </div>
+                            <div class="client-info">
+                                <h4>Suleman Sacranie</h4>
+                                <p>Founder, PrimeStart, Finance Platform</p>
+                            </div>
+                        </div>
+                        <div class="testimonial-content">
+                            <p>"The platform exceeded our expectations. User engagement increased by 40% and support tickets reduced by 60% within 3 months."</p>
+                        </div>
+                        <div class="testimonial-result">
+                            <i class="fas fa-check"></i>
+                            <span>40% increase in user engagement</span>
+                        </div>
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-header">
+                            <div class="client-photo">
+                                <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=150&q=80" alt="Dr Zahra" />
+                            </div>
+                            <div class="client-info">
+                                <h4>Dr Zahra</h4>
+                                <p>Founder, Bright Minds Nursery, Education Website</p>
+                            </div>
+                        </div>
+                        <div class="testimonial-content">
+                            <p>"Excellent work! We saw a 30% increase in enrollment inquiries and a 50% improvement in parent satisfaction scores."</p>
+                        </div>
+                        <div class="testimonial-result">
+                            <i class="fas fa-check"></i>
+                            <span>30% increase in inquiries</span>
+                        </div>
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-header">
+                            <div class="client-photo">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=150&q=80" alt="Malar" />
+                            </div>
+                            <div class="client-info">
+                                <h4>Malar</h4>
+                                <p>Founder, Malar M Coaching & Empowerment</p>
+                            </div>
+                        </div>
+                        <div class="testimonial-content">
+                            <p>"Love the new website — it perfectly showcases what we do! We've seen 55% better client engagement and 3x more bookings."</p>
+                        </div>
+                        <div class="testimonial-result">
+                            <i class="fas fa-check"></i>
+                            <span>55% better client engagement</span>
+                        </div>
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-header">
+                            <div class="client-photo">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=150&q=80" alt="Ahmed Khan" />
+                            </div>
+                            <div class="client-info">
+                                <h4>Ahmed Khan</h4>
+                                <p>CEO, TechStart Solutions, Investment Platform</p>
+                            </div>
+                        </div>
+                        <div class="testimonial-content">
+                            <p>"Outstanding results! Our conversion rate doubled and we're now processing 2.5x more transactions monthly."</p>
+                        </div>
+                        <div class="testimonial-result">
+                            <i class="fas fa-check"></i>
+                            <span>2.5x more transactions</span>
+                        </div>
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+            
+            <div class="success-cta">
+                <button class="success-btn primary-success-btn">
+                    <i class="fas fa-wrench"></i>
+                    Build Website
+                </button>
+                <button class="success-btn secondary-success-btn">
+                    <i class="fas fa-eye"></i>
+                    View Work
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ready to Join Success Stories Section -->
+    <section id="ready-to-join" class="ready-to-join">
+        <div class="container">
+            <div class="ready-content">
+                <h2>Ready to Join Our Success Stories?</h2>
+                <p>Your business deserves a website that works as hard as you do. Let us help you get the professional online presence you need.</p>
+                
+                <div class="guarantees">
+                    <div class="guarantee-item">
+                        <i class="fas fa-check"></i>
+                        <span>48-hour delivery guaranteed</span>
+                    </div>
+                    <div class="guarantee-item">
+                        <i class="fas fa-check"></i>
+                        <span>Money-back guarantee</span>
+                    </div>
+                    <div class="guarantee-item">
+                        <i class="fas fa-check"></i>
+                        <span>Free revisions included</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Can I upgrade my plan later?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, absolutely! You can upgrade your plan at any time. We'll help you transition smoothly to a higher tier with additional features and capabilities. The upgrade process is simple and we'll prorate any pricing differences.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What if I need more pages than included?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>No problem! We can add extra pages to your website for an additional fee. Each additional page is priced competitively, and we'll provide you with a transparent quote before proceeding with any extra work.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Are the delivery times guaranteed?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, our 48-hour delivery guarantee is our commitment to you. We understand the importance of getting your business online quickly, and we stand behind our delivery promises. If we don't meet our timeline, we'll work with you to make it right.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What's included in the £19/month hosting & support plan?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our hosting & support plan includes: 24/7 technical support, regular backups, security updates, performance monitoring, content updates (up to 2 hours/month), and priority support. It's everything you need to keep your website running smoothly.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What kind of custom functionality can you build?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We can build a wide range of custom functionality including: contact forms, booking systems, payment processing, user accounts, content management systems, e-commerce features, API integrations, and much more. Tell us what you need and we'll make it happen.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How do revisions work during the build process?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We include unlimited revisions during the build process to ensure you're completely satisfied with your website. We'll work closely with you, incorporating your feedback and making adjustments until everything is perfect. Your satisfaction is our priority.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Do I need your hosting, or can I host elsewhere?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>You have the flexibility to choose! While we recommend our hosting for optimal performance and support, you can host your website anywhere you prefer. We'll provide you with all the files and guidance needed to set up your site on any hosting provider.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Showcase Section -->
+    <section id="portfolio" class="portfolio-showcase">
+        <div class="container">
+            <div class="showcase-header">
+                <div class="header-content">
+                    <span class="section-tag">Portfolio</span>
+                    <h2>Digital Excellence in Action</h2>
+                    <p>Transforming ideas into digital masterpieces that drive real business results</p>
+                </div>
+                <div class="header-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Projects Delivered</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Client Satisfaction</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-grid">
+                <div class="portfolio-item featured">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="DAYTONA73 E-commerce Platform" />
+                        <div class="image-overlay">
+                            <div class="project-badge">Featured</div>
+                            <div class="project-actions">
+                                <a href="https://daytona73.com/?srsltid=AfmBOooKyxljAjTOqxM01vN5cPN9r3VVo0xJys0g0jU2KpmYoG8BPS1o" target="_blank" class="action-btn"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="project-category">E-commerce</span>
+                            <span class="project-year">2024</span>
+                        </div>
+                        <h3>DAYTONA73 - Luxury Leather</h3>
+                        <p>Premium leather e-commerce platform with AI-driven personalization, advanced inventory management, and real-time analytics. Features include custom product configurator, AR try-on, and seamless payment integration.</p>
+                        <div class="project-details">
+                            <div class="detail-item">
+                                <i class="fas fa-check"></i>
+                                <span>Custom Product Configurator</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-check"></i>
+                                <span>AR Virtual Try-On</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-check"></i>
+                                <span>AI Recommendation Engine</span>
+                            </div>
+                        </div>
+                        <div class="project-metrics">
+                            <div class="metric">
+                                <span class="metric-value">300%</span>
+                                <span class="metric-label">Revenue Growth</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">50K+</span>
+                                <span class="metric-label">Active Users</span>
+                            </div>
+                        </div>
+                        <div class="tech-tags">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">AI/ML</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1551698618-1dfe5d97d256?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Iron & Resin Fashion Platform" />
+                        <div class="image-overlay">
+                            <div class="project-actions">
+                                <a href="https://ironandresin.com/?srsltid=AfmBOordiPY3RZQ-9KbintWVfyuQ5fAxh1QWwvSAHeKLdvk0YhYcOHw5" target="_blank" class="action-btn"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="project-category">Fashion</span>
+                            <span class="project-year">2024</span>
+                        </div>
+                        <h3>Iron & Resin</h3>
+                        <p>French leather brand platform with advanced inventory management, multi-currency support, and automated order processing. Includes customer personalization and social commerce features.</p>
+                        <div class="project-details">
+                            <div class="detail-item">
+                                <i class="fas fa-check"></i>
+                                <span>Multi-Currency Support</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-check"></i>
+                                <span>Social Commerce</span>
+                            </div>
+                        </div>
+                        <div class="project-metrics">
+                            <div class="metric">
+                                <span class="metric-value">$2M+</span>
+                                <span class="metric-label">Revenue</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">99.9%</span>
+                                <span class="metric-label">Uptime</span>
+                            </div>
+                        </div>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Shopify</span>
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Stripe</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="EchoNest AI Therapy Platform" />
+                        <div class="image-overlay">
+                            <div class="project-actions">
+                                <a href="https://echonest.co.uk/" target="_blank" class="action-btn"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="project-category">Healthcare</span>
+                            <span class="project-year">2024</span>
+                        </div>
+                        <h3>EchoNest AI Therapy</h3>
+                        <p>AI-powered mental health platform with 24/7 personalized care, mood tracking, and automated therapy sessions. Features include voice analysis, progress tracking, and emergency support.</p>
+                        <div class="project-details">
+                            <div class="detail-item">
+                                <i class="fas fa-check"></i>
+                                <span>Voice Analysis</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-check"></i>
+                                <span>Progress Tracking</span>
+                            </div>
+                        </div>
+                        <div class="project-metrics">
+                            <div class="metric">
+                                <span class="metric-value">85%</span>
+                                <span class="metric-label">Wellbeing</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">2K+</span>
+                                <span class="metric-label">Users</span>
+                            </div>
+                        </div>
+                        <div class="tech-tags">
+                            <span class="tech-tag">AI/ML</span>
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Python</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="TechFlow SaaS Platform" />
+                        <div class="image-overlay">
+                            <div class="project-actions">
+                                <a href="#" class="action-btn"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="project-category">SaaS</span>
+                            <span class="project-year">2024</span>
+                        </div>
+                        <h3>TechFlow Platform</h3>
+                        <p>SaaS management system with AI automation, cloud integration, and real-time collaboration. Includes project tracking, team management, and automated reporting features.</p>
+                        <div class="project-details">
+                            <div class="detail-item">
+                                <i class="fas fa-check"></i>
+                                <span>Real-time Collaboration</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-check"></i>
+                                <span>Automated Reporting</span>
+                            </div>
+                        </div>
+                        <div class="project-metrics">
+                            <div class="metric">
+                                <span class="metric-value">40%</span>
+                                <span class="metric-label">Efficiency</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">55%</span>
+                                <span class="metric-label">Engagement</span>
+                            </div>
+                        </div>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">AWS</span>
+                            <span class="tech-tag">Docker</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="showcase-footer">
+                <div class="cta-content">
+                    <h3>Ready to Start Your Project?</h3>
+                    <p>Let's create something amazing together</p>
+                </div>
+                <div class="cta-actions">
+                    <button class="btn-primary" onclick="openProjectModal()">Start a Project</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get In Touch</h2>
+                <p>Ready to start your digital transformation? Let's talk!</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>softsprint@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+44 7466418993</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>BS5 0TD 9 Beaumont Street</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SoftSprint</h3>
+                    <p>Accelerating digital growth through innovative solutions and exceptional service.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Web Development</a></li>
+                        <li><a href="#services">Mobile Apps</a></li>
+                        <li><a href="#services">SEO Optimization</a></li>
+                        <li><a href="#services">Digital Marketing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-envelope"></i> softsprint@gmail.com</p>
+                    <p><i class="fas fa-phone"></i> +44 7466418993</p>
+                    <p><i class="fas fa-map-marker-alt"></i> BS5 0TD 9 Beaumont Street</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SoftSprint. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Pricing Form Modals -->
+    <!-- Essential Package Modal -->
+    <div class="pricing-modal-overlay" id="essentialModalOverlay">
+        <div class="pricing-modal-container">
+            <div class="pricing-modal-header">
+                <div class="pricing-modal-icon">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <div class="pricing-modal-title">
+                    <h2>Essential Package - £199</h2>
+                    <p>Perfect for local businesses needing a clean, professional online presence</p>
+                </div>
+                <button class="pricing-modal-close" id="essentialModalClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div class="pricing-modal-content">
+                <form class="pricing-form" id="essentialForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="essentialName">Full Name *</label>
+                            <input type="text" id="essentialName" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="essentialEmail">Email Address *</label>
+                            <input type="email" id="essentialEmail" name="email" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="essentialPhone">Phone Number *</label>
+                            <input type="tel" id="essentialPhone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="essentialBusiness">Business Name *</label>
+                            <input type="text" id="essentialBusiness" name="business" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="essentialWebsite">Current Website (if any)</label>
+                        <input type="url" id="essentialWebsite" name="website" placeholder="https://yourwebsite.com">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="essentialMessage">Tell us about your business *</label>
+                        <textarea id="essentialMessage" name="message" rows="4" required placeholder="What does your business do? What pages do you need?"></textarea>
+                    </div>
+                    
+                    <div class="pricing-summary">
+                        <h4>Package Summary</h4>
+                        <ul>
+                            <li>1-5 custom pages</li>
+                            <li>Mobile-responsive design</li>
+                            <li>Basic contact form</li>
+                            <li>Basic SEO setup</li>
+                            <li>SSL security certificate</li>
+                            <li>Google Business integration</li>
+                            <li>14-day launch support</li>
+                        </ul>
+                        <div class="total-price">Total: £199 (One-time payment)</div>
+                    </div>
+                    
+                    <button type="submit" class="pricing-submit-btn">
+                        <i class="fas fa-rocket"></i>
+                        Get Started - £199
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Professional Package Modal -->
+    <div class="pricing-modal-overlay" id="professionalModalOverlay">
+        <div class="pricing-modal-container">
+            <div class="pricing-modal-header">
+                <div class="pricing-modal-icon">
+                    <i class="fas fa-star"></i>
+                </div>
+                <div class="pricing-modal-title">
+                    <h2>Professional Package - £800</h2>
+                    <p>For growing businesses needing bookings, lead funnels, or custom tools</p>
+                </div>
+                <button class="pricing-modal-close" id="professionalModalClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div class="pricing-modal-content">
+                <form class="pricing-form" id="professionalForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="professionalName">Full Name *</label>
+                            <input type="text" id="professionalName" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="professionalEmail">Email Address *</label>
+                            <input type="email" id="professionalEmail" name="email" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="professionalPhone">Phone Number *</label>
+                            <input type="tel" id="professionalPhone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="professionalBusiness">Business Name *</label>
+                            <input type="text" id="professionalBusiness" name="business" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="professionalWebsite">Current Website (if any)</label>
+                        <input type="url" id="professionalWebsite" name="website" placeholder="https://yourwebsite.com">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="professionalFeatures">What features do you need? *</label>
+                        <textarea id="professionalFeatures" name="features" rows="3" required placeholder="Online booking, lead forms, e-commerce, blog, etc."></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="professionalMessage">Project Details *</label>
+                        <textarea id="professionalMessage" name="message" rows="4" required placeholder="Tell us about your business and what you want to achieve with your website"></textarea>
+                    </div>
+                    
+                    <div class="pricing-summary">
+                        <h4>Package Summary</h4>
+                        <ul>
+                            <li>6-10 custom pages</li>
+                            <li>Online booking or advanced forms</li>
+                            <li>SEO-optimised content</li>
+                            <li>Mobile-first design</li>
+                            <li>Blog or resources section</li>
+                            <li>Optional e-commerce</li>
+                            <li>30-day launch support</li>
+                        </ul>
+                        <div class="total-price">Total: £800 (One-time payment)</div>
+                    </div>
+                    
+                    <button type="submit" class="pricing-submit-btn">
+                        <i class="fas fa-rocket"></i>
+                        Get Started - £800
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Business Package Modal -->
+    <div class="pricing-modal-overlay" id="businessModalOverlay">
+        <div class="pricing-modal-container">
+            <div class="pricing-modal-header">
+                <div class="pricing-modal-icon">
+                    <i class="fas fa-crown"></i>
+                </div>
+                <div class="pricing-modal-title">
+                    <h2>Business Package - From £3500</h2>
+                    <p>For complex platforms with dashboards, integrations, and long-term support</p>
+                </div>
+                <button class="pricing-modal-close" id="businessModalClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div class="pricing-modal-content">
+                <form class="pricing-form" id="businessForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="businessName">Full Name *</label>
+                            <input type="text" id="businessName" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="businessEmail">Email Address *</label>
+                            <input type="email" id="businessEmail" name="email" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="businessPhone">Phone Number *</label>
+                            <input type="tel" id="businessPhone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="businessCompany">Company Name *</label>
+                            <input type="text" id="businessCompany" name="company" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="businessWebsite">Current Website/Platform</label>
+                        <input type="url" id="businessWebsite" name="website" placeholder="https://yourplatform.com">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="businessRequirements">Project Requirements *</label>
+                        <textarea id="businessRequirements" name="requirements" rows="4" required placeholder="Describe your platform needs, integrations, user management, etc."></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="businessTimeline">Preferred Timeline</label>
+                        <select id="businessTimeline" name="timeline">
+                            <option value="">Select timeline</option>
+                            <option value="1-2 months">1-2 months</option>
+                            <option value="3-4 months">3-4 months</option>
+                            <option value="5-6 months">5-6 months</option>
+                            <option value="flexible">Flexible</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="businessBudget">Budget Range</label>
+                        <select id="businessBudget" name="budget">
+                            <option value="">Select budget range</option>
+                            <option value="£3500-£5000">£3500-£5000</option>
+                            <option value="£5000-£10000">£5000-£10000</option>
+                            <option value="£10000+">£10000+</option>
+                            <option value="discuss">Let's discuss</option>
+                        </select>
+                    </div>
+                    
+                    <div class="pricing-summary">
+                        <h4>Package Summary</h4>
+                        <ul>
+                            <li>Fully custom development</li>
+                            <li>Feature planning + tech architecture</li>
+                            <li>Secure infrastructure</li>
+                            <li>Long-term support options</li>
+                            <li>Custom integrations</li>
+                            <li>User management system</li>
+                            <li>Advanced analytics</li>
+                        </ul>
+                        <div class="total-price">Starting from: £3500 (Scoped and Quoted)</div>
+                    </div>
+                    
+                    <button type="submit" class="pricing-submit-btn">
+                        <i class="fas fa-calendar"></i>
+                        Book Discovery Call
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Revenue Loss Calculator Modal -->
+    <div class="calculator-modal-overlay" id="calculatorModalOverlay">
+        <div class="calculator-modal-container">
+            <div class="calculator-modal-header">
+                <h2>Revenue Loss Calculator</h2>
+                <p>Enter your business details below to see how much revenue you're losing with your current website</p>
+                <button class="calculator-modal-close" id="calculatorModalClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div class="calculator-modal-content">
+                <div class="calculator-grid">
+                    <div class="calculator-input-section">
+                        <h3>Your Current Situation</h3>
+                        
+                        <div class="calculator-form-group">
+                            <label for="monthlyRevenue">Monthly Revenue (£)</label>
+                            <input type="number" id="monthlyRevenue" placeholder="4996" value="4996">
+                        </div>
+                        
+                        <div class="calculator-form-group">
+                            <label for="conversionRate">Website Conversion Rate (%)</label>
+                            <input type="number" id="conversionRate" placeholder="2" value="2" step="0.1">
+                        </div>
+                        
+                        <div class="calculator-form-group">
+                            <label for="monthlyVisitors">Monthly Website Visitors</label>
+                            <input type="number" id="monthlyVisitors" placeholder="1000" value="1000">
+                        </div>
+                    </div>
+                    
+                    <div class="calculator-results-section">
+                        <h3>Your Potential Loss</h3>
+                        
+                        <div class="loss-result monthly-loss">
+                            <div class="loss-amount" id="monthlyLoss">£4,996</div>
+                            <div class="loss-label">Lost revenue per month</div>
+                        </div>
+                        
+                        <div class="loss-result yearly-loss">
+                            <div class="loss-amount" id="yearlyLoss">£59,952</div>
+                            <div class="loss-label">Lost revenue per year</div>
+                        </div>
+                        
+                        <div class="potential-improvement">
+                            <h4>With a professional website:</h4>
+                            <ul>
+                                <li><span id="improvedConversions">40</span> conversions/month (vs <span id="currentConversions">20</span> current)</li>
+                                <li><span id="improvedRate">4%</span> conversion rate (vs <span id="currentRate">2%</span> current)</li>
+                                <li>£<span id="potentialRevenue">9,992</span> monthly revenue potential</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="calculator-cta">
+                    <p class="calculator-warning">Don't let another month pass losing £<span id="warningAmount">4,996</span> in potential revenue!</p>
+                    <button class="calculator-cta-btn">
+                        Get My Professional Website - From Only £199
+                    </button>
+                    <p class="calculator-note">Most clients earn it back within 1-2 days.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Form -->
+    <div class="modal-overlay" id="projectModal">
+        <div class="modal-container">
+            <div class="modal-header">
+                <div class="modal-icon">
+                    <i class="fas fa-rocket"></i>
+                </div>
+                <div class="modal-title">
+                    <h3>Let's Build Your Website!</h3>
+                    <p>Tell us about your project and we'll get started</p>
+                </div>
+                <button class="modal-close" id="closeModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <form class="modal-form" id="projectForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="fullName">Name *</label>
+                        <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" placeholder="your@gmail.com" required>
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" placeholder="XXX XXX XXX" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="company">Company/Business</label>
+                        <input type="text" id="company" name="company" placeholder="Your company name">
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="currentWebsite">Current Website (if any)</label>
+                    <input type="url" id="currentWebsite" name="currentWebsite" placeholder="https://your-current-website.com">
+                </div>
+                
+                <div class="form-group">
+                    <label for="projectDetails">Project Details *</label>
+                    <textarea id="projectDetails" name="projectDetails" placeholder="Briefly describe your business and what you need." rows="4" required></textarea>
+                </div>
+                
+                <button type="submit" class="btn btn-modal">
+                    <i class="fas fa-rocket"></i>
+                    Start My Project
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
